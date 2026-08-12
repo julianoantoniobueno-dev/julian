@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo da Tecnologia</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #222;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0d47a1, #42a5f5);
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            font-size: 45px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 20px;
+        }
+
+        nav {
+            background: #082b5c;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #64b5f6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .intro h2 {
+            color: #0d47a1;
+            margin-bottom: 15px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card .icon {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            color: #1565c0;
+            margin-bottom: 10px;
+        }
+
+        .curiosidades {
+            background: #e3f2fd;
+            margin-top: 40px;
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        .curiosidades h2 {
+            color: #0d47a1;
+            margin-bottom: 15px;
+        }
+
+        .curiosidades li {
+            margin: 10px 0;
+        }
+
+        footer {
+            background: #082b5c;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>💻 Mundo da Tecnologia</h1>
+        <p>Descobrindo o futuro através da tecnologia!</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#tecnologias">Tecnologias</a>
+        <a href="#curiosidades">Curiosidades</a>
+    </nav>
+
+    <main class="container" id="inicio">
+
+        <section class="intro">
+            <h2>O que é tecnologia?</h2>
+            <p>
+                Tecnologia é o conjunto de conhecimentos, ferramentas e técnicas
+                utilizados para solucionar problemas e facilitar a vida das pessoas.
+                Ela está presente em celulares, computadores, carros, hospitais,
+                escolas e muitos outros lugares.
+            </p>
+        </section>
+
+        <section id="tecnologias">
+            <h2 style="text-align:center; color:#0d47a1; margin-bottom:25px;">
+                Principais tecnologias
+            </h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <div class="icon">🤖</div>
+                    <h3>Inteligência Artificial</h3>
+                    <p>
+                        A inteligência artificial permite que computadores realizem
+                        tarefas que normalmente exigem inteligência humana.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="icon">📱</div>
+                    <h3>Celulares</h3>
+                    <p>
+                        Os smartphones permitem comunicação, acesso à internet,
+                        jogos, fotografias e muitas outras atividades.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="icon">🌐</div>
+                    <h3>Internet</h3>
+                    <p>
+                        A internet conecta pessoas e computadores de diferentes
+                        partes do mundo.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="icon">🚀</div>
+                    <h3>Tecnologia Espacial</h3>
+                    <p>
+                        Satélites, foguetes e sondas ajudam os seres humanos a
+                        explorar o espaço e estudar o universo.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="curiosidades" id="curiosidades">
+            <h2>🔎 Curiosidades sobre tecnologia</h2>
+
+            <ul>
+                <li>O primeiro computador eletrônico ocupava uma sala inteira.</li>
+                <li>Hoje existem bilhões de pessoas conectadas à internet.</li>
+                <li>Os smartphones possuem mais capacidade de processamento do que muitos computadores antigos.</li>
+                <li>A tecnologia é utilizada na medicina para ajudar no diagnóstico e tratamento de doenças.</li>
+                <li>Robôs podem ser usados em fábricas, hospitais e pesquisas.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Mundo da Tecnologia 💙</p>
+        <p>Projeto escolar sobre tecnologia</p>
+    </footer>
+
+</body>
+</html>
